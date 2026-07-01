@@ -1,9 +1,0 @@
-# Xcode
-build/
-DerivedData/
-xcuserdata/
-*.xcworkspace
-
-# macOS
-.DS_Store
-
