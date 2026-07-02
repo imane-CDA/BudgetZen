@@ -8,11 +8,33 @@
 import SwiftUI
 
 struct TransactionsView: View {
+
+    let transactions: [Transaction]
+
     var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+
+        ScrollView {
+
+            VStack(alignment: .leading, spacing: 16) {
+
+                ForEach(transactions) { transaction in
+
+                    RowTransactionsView(transation: transaction)
+
+                }
+
+            }
+            .padding(.horizontal, 18)
+        }
     }
 }
 
 #Preview {
-    TransactionsView()
+    ZStack {
+        Color.primaryBackground
+            .ignoresSafeArea()
+        TransactionsView(
+            transactions: Transaction.mocks
+        )
+    }
 }

@@ -21,30 +21,12 @@ extension Transaction {
 
     static var mocks: [Transaction] {
         [
-            // REVENUS (7)
-
             Transaction(
-                title: "Salaire",
-                amount: 1200,
-                category: "Travail",
-                type: .income,
-                date: "18/06/2026"
-            ),
-
-            Transaction(
-                title: "Vente occasion",
-                amount: 50,
-                category: "Autre",
-                type: .income,
-                date: "16/06/2026"
-            ),
-
-            Transaction(
-                title: "Prime",
-                amount: 300,
-                category: "Travail",
-                type: .income,
-                date: "10/06/2026"
+                title: "Netflix",
+                amount: 14,
+                category: "Loisir",
+                type: .expense,
+                date: "17/06/2026"
             ),
 
             Transaction(
@@ -56,11 +38,11 @@ extension Transaction {
             ),
 
             Transaction(
-                title: "Remboursement",
-                amount: 75,
-                category: "Autre",
-                type: .income,
-                date: "05/06/2026"
+                title: "Courses",
+                amount: 85,
+                category: "Alimentation",
+                type: .expense,
+                date: "18/06/2026"
             ),
 
             Transaction(
@@ -72,29 +54,35 @@ extension Transaction {
             ),
 
             Transaction(
-                title: "Vente meuble",
-                amount: 180,
-                category: "Autre",
-                type: .income,
-                date: "01/06/2026"
+                title: "Restaurant",
+                amount: 35,
+                category: "Loisir",
+                type: .expense,
+                date: "12/06/2026"
             ),
 
-            // DÉPENSES (5)
-
             Transaction(
-                title: "Courses",
-                amount: 85,
-                category: "Alimentation",
-                type: .expense,
+                title: "Salaire",
+                amount: 1200,
+                category: "Travail",
+                type: .income,
                 date: "18/06/2026"
             ),
 
             Transaction(
-                title: "Netflix",
-                amount: 14,
-                category: "Loisir",
+                title: "Électricité",
+                amount: 90,
+                category: "Maison",
                 type: .expense,
-                date: "17/06/2026"
+                date: "09/06/2026"
+            ),
+
+            Transaction(
+                title: "Vente occasion",
+                amount: 50,
+                category: "Autre",
+                type: .income,
+                date: "16/06/2026"
             ),
 
             Transaction(
@@ -106,19 +94,27 @@ extension Transaction {
             ),
 
             Transaction(
-                title: "Restaurant",
-                amount: 35,
-                category: "Loisir",
-                type: .expense,
-                date: "12/06/2026"
+                title: "Prime",
+                amount: 300,
+                category: "Travail",
+                type: .income,
+                date: "10/06/2026"
             ),
 
             Transaction(
-                title: "Électricité",
-                amount: 90,
-                category: "Maison",
-                type: .expense,
-                date: "09/06/2026"
+                title: "Vente meuble",
+                amount: 180,
+                category: "Autre",
+                type: .income,
+                date: "01/06/2026"
+            ),
+
+            Transaction(
+                title: "Remboursement",
+                amount: 75,
+                category: "Autre",
+                type: .income,
+                date: "05/06/2026"
             ),
         ]
     }
