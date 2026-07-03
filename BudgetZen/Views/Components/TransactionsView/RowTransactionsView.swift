@@ -15,10 +15,7 @@ struct RowTransactionsView: View {
 
         VStack(spacing: 8) {
 
-            Divider()
-                .frame(height: 0.5)
-                .background(Color.secondaryText).opacity(0.2)
-                .padding(.bottom, 8)
+           DividerView()
 
             HStack {
 
@@ -26,7 +23,7 @@ struct RowTransactionsView: View {
 
                 Spacer()
 
-                Text(transation.type.rawValue)
+                Text(transation.type?.rawValue ?? "N/C")
                     .font(.footnote).bold()
                     .frame(width: 81)
                     .frame(height: 24)
@@ -65,6 +62,6 @@ struct RowTransactionsView: View {
     ZStack {
         Color.primaryBackground
             .ignoresSafeArea()
-        RowTransactionsView(transation: Transaction.mock)
+        RowTransactionsView(transation: mock)
     }
 }

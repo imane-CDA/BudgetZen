@@ -23,15 +23,14 @@ func verificationAmount(_ amount: Double) -> String {
 
 // ------------------------------------------------------------ //
 
-var transactions: [Transaction] = Transaction.mocks
 
 var currentAmount: Double {
 
-    let incomeArray: [Transaction] = transactions.filter {
+    let incomeArray: [Transaction] = mocks.filter {
         $0.type == .income
     }
 
-    let expenseArray: [Transaction] = transactions.filter {
+    let expenseArray: [Transaction] = mocks.filter {
         $0.type == .expense
     }
 
@@ -47,7 +46,7 @@ var currentAmount: Double {
 
 var totalAmount: Double {
 
-    let incomeArray: [Transaction] = transactions.filter { $0.type == .income }
+    let incomeArray: [Transaction] = mocks.filter { $0.type == .income }
 
     let incomes: [Double] = incomeArray.map { $0.amount }
 

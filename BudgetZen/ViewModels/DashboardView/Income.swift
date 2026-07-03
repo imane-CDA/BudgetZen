@@ -11,7 +11,7 @@ import Foundation
 
 var countIncome: Int {
 
-    let amountArray: [Transaction] = transactions.filter { $0.type == .income }
+    let amountArray: [Transaction] = mocks.filter { $0.type == .income }
 
     return amountArray.count
 

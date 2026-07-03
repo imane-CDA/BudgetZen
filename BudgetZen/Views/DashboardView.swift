@@ -9,9 +9,8 @@ import SwiftUI
 
 struct DashboardView: View {
 
-    let transactions: [Transaction]
-
     var body: some View {
+        
         VStack(alignment: .leading, spacing: 38) {
 
             AppTitleView()
@@ -45,7 +44,7 @@ struct DashboardView: View {
 
             GlobalStatsCard(
                 title: "Transactions",
-                total: Double(Int(transactions.count)),
+                total: Double(Int(mocks.count)),
                 message: "\(countIncome) revenus - \(countExpense) dépenses",
                 symbole: "arrow.left.arrow.right.circle.fill",
                 color: .blue,
@@ -64,6 +63,6 @@ struct DashboardView: View {
         Color.primaryBackground
             .ignoresSafeArea()
 
-        DashboardView(transactions: Transaction.mocks)
+        DashboardView()
     }
 }

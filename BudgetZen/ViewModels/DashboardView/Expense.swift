@@ -9,7 +9,7 @@ import Foundation
 
 var totalExpense: Double {
 
-    let expenseArray: [Transaction] = transactions.filter {
+    let expenseArray: [Transaction] = mocks.filter {
         $0.type == .expense
     }
 
@@ -23,7 +23,7 @@ var totalExpense: Double {
 
 var countExpense: Int {
 
-    let expenseArray: [Transaction] = transactions.filter {
+    let expenseArray: [Transaction] = mocks.filter {
         $0.type == .expense
     }
 

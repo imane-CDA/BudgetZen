@@ -14,5 +14,9 @@ struct StatisticsView: View {
 }
 
 #Preview {
-    StatisticsView()
+    ZStack {
+        Color.primaryBackground
+            .ignoresSafeArea()
+        StatisticsView()
+    }
 }

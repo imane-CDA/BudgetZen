@@ -7,10 +7,9 @@
 
 import Foundation
 
+enum TransactionType: String, CaseIterable {
 
-enum TransactionType : String, CaseIterable {
-
-case income = "Revenu"
-case expense = "Dépense"
+    case income = "Revenu"
+    case expense = "Dépense"
 
 }

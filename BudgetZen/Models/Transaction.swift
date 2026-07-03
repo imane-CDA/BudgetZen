@@ -7,15 +7,14 @@
 
 import Foundation
 
+struct Transaction: Identifiable {
 
-struct Transaction  : Identifiable {
+    let id = UUID()
 
-let id = UUID()
-
-var title : String
-var amount : Double
-var category : String
-var type : TransactionType
-var date : String
+    var title: String
+    var amount: Double
+    var category: String
+    var type: TransactionType?
+    var date: String
 
 }

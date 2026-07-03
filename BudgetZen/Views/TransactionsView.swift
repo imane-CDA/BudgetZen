@@ -9,7 +9,6 @@ import SwiftUI
 
 struct TransactionsView: View {
 
-    let transactions: [Transaction]
 
     var body: some View {
 
@@ -17,12 +16,11 @@ struct TransactionsView: View {
 
             VStack(alignment: .leading, spacing: 16) {
 
-                ForEach(transactions) { transaction in
+                ForEach(mocks) { transaction in
 
                     RowTransactionsView(transation: transaction)
 
                 }
-
             }
             .padding(.horizontal, 18)
         }
@@ -33,8 +31,6 @@ struct TransactionsView: View {
     ZStack {
         Color.primaryBackground
             .ignoresSafeArea()
-        TransactionsView(
-            transactions: Transaction.mocks
-        )
+        TransactionsView()
     }
 }
