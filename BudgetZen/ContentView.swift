@@ -11,6 +11,7 @@ struct ContentView: View {
 
     @State var selection: Int = 1
     @State private var searchText: String = ""
+    @State private var transactionType: TransactionType? = nil
 
     var body: some View {
 
@@ -29,15 +30,46 @@ struct ContentView: View {
                 NavigationStack {
 
                     VStack(alignment: .leading) {
-                        Text("Transactions")
-                            .font(.title)
-                            .fontWeight(.semibold)
-                            .padding(.horizontal)
 
-                        TransactionsView()
+                        HStack {
+                            Text("Transactions")
+                                .font(.title)
+                                .fontWeight(.semibold)
+                                .padding(.horizontal)
+
+                                
+                                Spacer()
+                                
+                                Menu {
+
+                                    Button("Tous") {
+                                        transactionType = nil
+                                    }
+
+                                    Button("Revenus") {
+                                        transactionType = .income
+                                    }
+
+                                    Button("Dépenses") {
+                                        transactionType = .expense
+                                    }
+                                    
+                                } label : {
+                                    Image(systemName: "line.3.horizontal.decrease")
+                                        .font(.title).bold()
+                                        .foregroundStyle(.indigo)
+                                }
+                            }
+                        }
+
+                        TransactionsView(
+                            searchText: $searchText,
+                            transactionType: $transactionType
+                        )
                     }
+
                 }
-            }
+
 
             Tab("Ajouter", systemImage: "plus.circle.fill") {
                 NavigationStack {
@@ -54,7 +86,7 @@ struct ContentView: View {
                 }
             }
 
-            Tab("Statistiques", systemImage: "chart.bar.fill") {
+            Tab("Statistiques", systemImage: "chart.pie.fill") {
                 NavigationStack {
 
                     VStack(alignment: .leading) {
@@ -70,7 +102,42 @@ struct ContentView: View {
 
             Tab("Recherche", systemImage: "magnifyingglass", role: .search) {
                 NavigationStack {
-                    StatisticsView()
+                    
+                    HStack {
+                        
+                        Text("Transactions")
+                            .font(.title)
+                            .fontWeight(.semibold)
+                            .padding(.horizontal)
+
+                        
+                        Spacer()
+                        
+                        Menu {
+                            
+                            Button("Tous") {
+                                transactionType = nil
+                            }
+                            
+                            Button("Revenus") {
+                                transactionType = .income
+                            }
+                            
+                            Button("Dépenses") {
+                                transactionType = .expense
+                            }
+                            
+                        } label : {
+                            Image(systemName: "line.3.horizontal.decrease")
+                                .font(.title).bold()
+                                .foregroundStyle(.indigo)
+                        }
+                    }
+                    
+                    TransactionsView(
+                        searchText: $searchText,
+                        transactionType: $transactionType
+                    )
                 }
                 .searchable(
                     text: $searchText,

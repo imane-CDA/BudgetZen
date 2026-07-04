@@ -152,7 +152,10 @@ struct AddTransactionsView: View {
                             category = ""
                             selectedType = nil
                             date = ""
-
+                            
+                            errorMessage = (title: "", amount: "", type: "", category: "",
+                                          date: "")
+                            
                         } else {
 
                             errorMessage = errorTransaction(newTransaction)

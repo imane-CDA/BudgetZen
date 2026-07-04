@@ -62,5 +62,7 @@ func errorTransaction(_ transaction: Transaction) -> (
 func appendTransaction(_ transaction: Transaction) {
 
     mocks.append(transaction)
+    
+    print("ok")
 
 }
