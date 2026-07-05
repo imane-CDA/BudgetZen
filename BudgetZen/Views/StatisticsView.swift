@@ -8,7 +8,7 @@
 import SwiftUI
 
 struct StatisticsView: View {
-
+    
     var body: some View {
         
         ScrollView {
@@ -91,7 +91,35 @@ struct StatisticsView: View {
                 
                 TitleTopStatisticsView()
                 
-                Text("aa")
+                if let topIncomeTransaction = topIncome(mocks) {
+                    TopStatsCard(
+                        type: (topIncomeTransaction.type ?? .income).rawValue,
+                        total: topIncomeTransaction.amount,
+                        category: topIncomeTransaction.category,
+                        color: .green,
+                        currency: true
+                    )
+                }
+                
+                if let topExpenseTransaction = topExpense(mocks) {
+                    TopStatsCard(
+                        type: (topExpenseTransaction.type ?? .income).rawValue,
+                        total: topExpenseTransaction.amount,
+                        category: topExpenseTransaction.category,
+                        color: .red,
+                        currency: true
+                    )
+                }
+                
+                if let topCategoryTransaction = topCategory(mocks) {
+                    TopStatsCard(
+                        type: "Catégorie",
+                        total: 0,
+                        category: topCategoryTransaction,
+                        color: .blue,
+                        currency: false
+                    )
+            }
                 
                 Spacer()
                 
