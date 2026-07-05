@@ -12,7 +12,7 @@ var mock: Transaction =
         title: "Salaire",
         amount: 1200,
         category: "Travail",
-        type: nil,
+        type: .income,
         date: "18/06/2026"
     )
 

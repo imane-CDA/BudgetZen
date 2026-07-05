@@ -13,11 +13,11 @@ var filteredCategory: [String] {
 
 }
 
-// ------------------------------------ //             // retour --> clés + ":" + type de la valeur
+// ------------------------------------ //
 
-func errorTransaction(_ transaction: Transaction) -> (
-    title: String, amount: String, type: String, category: String, date: String
-) {
+func errorTransaction(_ transaction: Transaction) ->
+// retour --> clés + ":" + type de la valeur
+(title: String, amount: String, type: String, category: String, date: String) {
 
     //  Déclaration des variables contenant les valeurs de mes clés
     var title: String = ""

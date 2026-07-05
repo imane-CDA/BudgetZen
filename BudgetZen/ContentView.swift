@@ -37,39 +37,37 @@ struct ContentView: View {
                                 .fontWeight(.semibold)
                                 .padding(.horizontal)
 
-                                
-                                Spacer()
-                                
-                                Menu {
+                            Spacer()
 
-                                    Button("Tous") {
-                                        transactionType = nil
-                                    }
+                            Menu {
 
-                                    Button("Revenus") {
-                                        transactionType = .income
-                                    }
-
-                                    Button("Dépenses") {
-                                        transactionType = .expense
-                                    }
-                                    
-                                } label : {
-                                    Image(systemName: "line.3.horizontal.decrease")
-                                        .font(.title).bold()
-                                        .foregroundStyle(.indigo)
+                                Button("Tous") {
+                                    transactionType = nil
                                 }
+
+                                Button("Revenus") {
+                                    transactionType = .income
+                                }
+
+                                Button("Dépenses") {
+                                    transactionType = .expense
+                                }
+
+                            } label: {
+                                Image(systemName: "line.3.horizontal.decrease")
+                                    .font(.title).bold()
+                                    .foregroundStyle(.indigo)
                             }
                         }
-
-                        TransactionsView(
-                            searchText: $searchText,
-                            transactionType: $transactionType
-                        )
                     }
 
+                    TransactionsView(
+                        searchText: $searchText,
+                        transactionType: $transactionType
+                    )
                 }
 
+            }
 
             Tab("Ajouter", systemImage: "plus.circle.fill") {
                 NavigationStack {
@@ -102,38 +100,37 @@ struct ContentView: View {
 
             Tab("Recherche", systemImage: "magnifyingglass", role: .search) {
                 NavigationStack {
-                    
+
                     HStack {
-                        
+
                         Text("Transactions")
                             .font(.title)
                             .fontWeight(.semibold)
                             .padding(.horizontal)
 
-                        
                         Spacer()
-                        
+
                         Menu {
-                            
+
                             Button("Tous") {
                                 transactionType = nil
                             }
-                            
+
                             Button("Revenus") {
                                 transactionType = .income
                             }
-                            
+
                             Button("Dépenses") {
                                 transactionType = .expense
                             }
-                            
-                        } label : {
+
+                        } label: {
                             Image(systemName: "line.3.horizontal.decrease")
                                 .font(.title).bold()
                                 .foregroundStyle(.indigo)
                         }
                     }
-                    
+
                     TransactionsView(
                         searchText: $searchText,
                         transactionType: $transactionType

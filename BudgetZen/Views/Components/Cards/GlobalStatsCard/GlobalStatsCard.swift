@@ -14,7 +14,8 @@ struct GlobalStatsCard: View {
     let message: String
     let symbole: String
     let color: Color
-    var currency : Bool
+    let currency : Bool
+    let border : Bool
 
     var body: some View {
 
@@ -47,9 +48,9 @@ struct GlobalStatsCard: View {
         .frame(height: 142)
         .padding(18)
         .background(
-            color.opacity(0.2)
-                .clipShape(.rect(cornerRadius: 16))
-
+            RoundedRectangle(cornerRadius: 16)
+                .stroke(border ? color : .primaryBackground, lineWidth: 2)
+                .fill(border ? .primaryBackground.opacity(0.2) : color.opacity(0.2))
         )
 
     }
@@ -62,6 +63,7 @@ struct GlobalStatsCard: View {
         message: verificationAmount(currentAmount),
         symbole: "creditcard.circle.fill",
         color: .green,
-        currency: true
+        currency: true,
+        border: false
     )
 }

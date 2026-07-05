@@ -11,7 +11,9 @@ struct DetailStatsCard: View {
     
     let title: String
     let total : Double
+    var currency : Bool
     let color: Color
+
     
     var body: some View {
 
@@ -20,7 +22,7 @@ struct DetailStatsCard: View {
             Text(title)
                 .font(.headline)
 
-            Text(String(format: "%.2f", total) + " €")
+            Text(String(format: (currency ? "%.2f" : "%.0f" ), total) + (currency ? " €" : ""))
                 .font(.title2).bold()
                 .foregroundStyle(color)
 
@@ -41,6 +43,7 @@ struct DetailStatsCard: View {
         DetailStatsCard(
             title : "Total revenus",
             total :  totalAmount,
+            currency: true,
             color : .green
         )
     }

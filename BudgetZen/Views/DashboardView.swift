@@ -23,7 +23,8 @@ struct DashboardView: View {
                 message: verificationAmount(currentAmount),
                 symbole: "creditcard.circle.fill",
                 color: .green,
-                currency: true
+                currency: true,
+                border: false
             )
 
             HStack(spacing: 20) {
@@ -31,12 +32,14 @@ struct DashboardView: View {
                 DetailStatsCard(
                     title: "Total revenus",
                     total: totalAmount,
+                    currency: true,
                     color: .green
                 )
 
                 DetailStatsCard(
                     title: "Total dépenses",
                     total: totalExpense,
+                    currency: true,
                     color: .red
                 )
 
@@ -48,7 +51,8 @@ struct DashboardView: View {
                 message: "\(countIncome) revenus - \(countExpense) dépenses",
                 symbole: "arrow.left.arrow.right.circle.fill",
                 color: .blue,
-                currency: false
+                currency: false,
+                border: false
             )
 
             Spacer()

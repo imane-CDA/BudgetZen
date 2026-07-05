@@ -30,3 +30,12 @@ var countExpense: Int {
     return expenseArray.count
 
 }
+
+
+// ------------------------------------------------------------ //
+
+func everageExpense() -> Double {
+    
+    return totalExpense / Double(countExpense)
+    
+}
