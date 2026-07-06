@@ -8,7 +8,31 @@ L’application permet de suivre ses revenus et ses dépenses à travers une int
 
 ## Aperçu de l'application
 
-<img src="screenshot.png" width="300"/>
+
+### Tableau de bord
+
+<img src="BudgetZen/ScreensShot/Accueil.png" width="300"/>
+
+
+### Liste des transactions
+
+<img src="BudgetZen/ScreensShot/Transactions.png" width="300"/>
+
+
+### Ajouter une transaction
+
+<img src="BudgetZen/ScreensShot/Ajouter.png" width="300"/>
+
+
+### Rechercher une transaction avec filtres
+
+<img src="BudgetZen/ScreensShot/recherches+filtres.png" width="300"/>
+
+
+### Statistiques
+
+<img src="BudgetZen/ScreensShot/Statistiques.png" width="300"/>
+
 
 ---
 
